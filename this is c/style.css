@@ -1,0 +1,25 @@
+
+.b{
+    display: flex;
+    
+    justify-content:  center;
+       
+}
+.u{
+ display: inline-block;
+ /*border: 2px solid rgb(8, 118, 143) ;*/
+ font-family: lobster;
+ color: ;
+ padding: 5px;
+
+}
+.why{
+    height: 400px;
+    
+}
+.img container{
+    mix-blend-mode: multiply;
+    
+    
+
+}
